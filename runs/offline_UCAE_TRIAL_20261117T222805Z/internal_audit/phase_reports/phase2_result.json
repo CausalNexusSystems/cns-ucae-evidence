@@ -1,0 +1,31 @@
+{
+  "phase": 2,
+  "name": "Build & Test Suite (offline, vendored)",
+  "verdict": "PASS",
+  "cases": [
+    {
+      "id": "P2.1",
+      "description": "Kernel built from vendored crates with no network access (--offline --locked)",
+      "expected": "build succeeded",
+      "actual": "succeeded",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P2.2",
+      "description": "Full test suite of UCAE M5.9.2 (every unit and acceptance test of the kernel)",
+      "expected": "192 passed, 0 failed",
+      "actual": "192 passed, 0 failed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P2.3",
+      "description": "No compiler warnings",
+      "expected": "0",
+      "actual": "0",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

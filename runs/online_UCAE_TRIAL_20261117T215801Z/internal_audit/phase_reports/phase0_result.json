@@ -1,0 +1,16 @@
+{
+  "ucae_kernel": "UCAE M5.9.2 (crate cns-ucae 0.5.92) — CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470",
+  "phase": 0,
+  "name": "Network Status Verification",
+  "verdict": "PASS",
+  "cases": [
+    {
+      "id": "P0.1",
+      "description": "Network state recorded at the start of the online run",
+      "expected": "recorded",
+      "actual": "NETWORK_REACHABLE",
+      "pass": true,
+      "detail": "NETWORK_REACHABLE \u2014 TCP connection accepted by 8.8.8.8:53, 1.1.1.1:53"
+    }
+  ]
+}

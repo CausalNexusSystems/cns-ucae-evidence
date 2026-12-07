@@ -1,0 +1,9 @@
+UCAE M5.9.2 (crate cns-ucae 0.5.92) — official trial pair on the MIMXRT1060-EVK — roots sealed to Bitcoin via OpenTimestamps
+record root (RFC 6962 over 460 files): 64bc329173fc37ad5ec37f378a2441d86db8d9006c822be7066996fde00fc5f9
+MANIFEST.tsv SHA-256: c8f0a73cc32677d02ebbae0391ccf6ed4f81528849b76dd37aff7d8c3ce85769
+results seal (both runs = cloud reference): fd0d1d5deff3920317245ea08b871066bd56b76dfc486527bb34369ac0bf37ee
+run 1 online  UCAE_TRIAL_20261117T215801Z merkle_root: cfdbe6845302bff5a76ef7217b090fb72e3048f4fedd346f3c1a209a90db5acc
+run 2 offline UCAE_TRIAL_20261117T222805Z merkle_root: 172ff56514e6d74049bafe384004bb84abe96aacf01e2b93d2b9c14a577c4822
+campaign: committed 2026-11-17T21:12:50Z at chain tip 976321; block 976327 0000000000000000000017db07c135f02ee2ee0c4d0de29c472b0680b736a356 mined 2026-11-17T21:54:41Z; silicon campaign digest (both runs) df1e6ae93af8105fd59af8aea7f2b8ca2403c0ce2cfc6d586b9b7f05d4950adb
+trial package trees by digest: vendor 0b26ea8ad7764f8baafe4764a3a142e9cbb2c24500d81894160d5fc4a1139bea (38 crates); lean 8780026a946922cf967bfd8e69661076df25dc5b940563c1df9b8a061d528967 (3826 files); .venv 3f26f1530f9e00da31954de56432f77815c3ab2baf4ce179cff4283f233e0374 (1168 files)
+previous records: UCAE-SEAL-0016_M5_9_2 (kernel source and adoption), UCAE-SEAL-0008_M5_9_1_F11

@@ -1,0 +1,2 @@
+# UCAE M5.9.2 (crate cns-ucae 0.5.92) — CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470
+package_merkle_root: e11cb7a69b0bc8d9916d40693e268cdc1877d8cd348b1a62f71f8f1c01b49f37

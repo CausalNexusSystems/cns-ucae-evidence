@@ -1,0 +1,8 @@
+Documentation (README.md, VERIFY.md, NOTICE.md, CITATION.cff): Creative Commons Attribution 4.0 International (CC BY 4.0),
+https://creativecommons.org/licenses/by/4.0/ — Copyright (c) 2026 Anthony Moreno.
+
+Evidence files (runs/, timestamp/) and verification tools (tools/): Copyright (c) 2026 Anthony Moreno. All rights reserved,
+except that anyone may download, copy and run them without modification for the purpose of verifying this package, and may
+redistribute unmodified copies with attribution.
+
+No licence is granted under any patent or patent application, including U.S. Provisional Applications 64/183,470 and 64/213,817.

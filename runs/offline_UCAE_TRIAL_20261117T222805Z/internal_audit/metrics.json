@@ -1,0 +1,222 @@
+{
+  "trial": "UCAE KERNEL TRIAL M5.9.2 (crate cns-ucae 0.5.92: code proved in Lean (Charon + Aeneas; rewrites R1, R3-A, R5-S, R6-bis-I), same results as the sealed predecessor; Cortex-M7 identity 15/15 in QEMU and 6/6 on the i.MX RT1062 silicon at 600 MHz)",
+  "run_id": "UCAE_TRIAL_20261117T222805Z",
+  "network_role": "offline",
+  "results_seal": "fd0d1d5deff3920317245ea08b871066bd56b76dfc486527bb34369ac0bf37ee",
+  "reference_results_seal": "fd0d1d5deff3920317245ea08b871066bd56b76dfc486527bb34369ac0bf37ee",
+  "evidence_merkle_root": "50591198352debe4b887d375a1dad23d9a2d699c764cd35d4a425f031d272b63",
+  "evidence_phases": [
+    {
+      "phase": "baseline-before",
+      "verdict": "ADMITTED",
+      "claims": 40,
+      "controls_detected": 1,
+      "controls": 1
+    },
+    {
+      "phase": "kat-cross-language",
+      "verdict": "ADMITTED",
+      "claims": 10,
+      "controls_detected": 2,
+      "controls": 2
+    },
+    {
+      "phase": "differential-20000",
+      "verdict": "ADMITTED",
+      "claims": 4,
+      "controls_detected": 1,
+      "controls": 1
+    },
+    {
+      "phase": "theorem1-exact-radius",
+      "verdict": "ADMITTED",
+      "claims": 1,
+      "controls_detected": 1,
+      "controls": 1
+    },
+    {
+      "phase": "certificate-soundness",
+      "verdict": "ADMITTED",
+      "claims": 2,
+      "controls_detected": 1,
+      "controls": 1
+    },
+    {
+      "phase": "admission-scenarios",
+      "verdict": "ADMITTED",
+      "claims": 10,
+      "controls_detected": 2,
+      "controls": 2
+    },
+    {
+      "phase": "measured-platform-real-tpm",
+      "verdict": "ADMITTED",
+      "claims": 5,
+      "controls_detected": 2,
+      "controls": 2
+    },
+    {
+      "phase": "fast-path-tesla",
+      "verdict": "ADMITTED",
+      "claims": 1,
+      "controls_detected": 2,
+      "controls": 2
+    },
+    {
+      "phase": "bus-adapters",
+      "verdict": "ADMITTED",
+      "claims": 3,
+      "controls_detected": 3,
+      "controls": 3
+    },
+    {
+      "phase": "traceability",
+      "verdict": "ADMITTED",
+      "claims": 2,
+      "controls_detected": 2,
+      "controls": 2
+    },
+    {
+      "phase": "joint-radius",
+      "verdict": "ADMITTED",
+      "claims": 9,
+      "controls_detected": 4,
+      "controls": 4
+    },
+    {
+      "phase": "robust-conformal",
+      "verdict": "ADMITTED",
+      "claims": 2,
+      "controls_detected": 2,
+      "controls": 2
+    },
+    {
+      "phase": "online-coverage",
+      "verdict": "ADMITTED",
+      "claims": 2,
+      "controls_detected": 2,
+      "controls": 2
+    },
+    {
+      "phase": "group-faults",
+      "verdict": "ADMITTED",
+      "claims": 2,
+      "controls_detected": 2,
+      "controls": 2
+    },
+    {
+      "phase": "exact-joint-radius",
+      "verdict": "ADMITTED",
+      "claims": 4,
+      "controls_detected": 2,
+      "controls": 2
+    },
+    {
+      "phase": "fresh-probes",
+      "verdict": "ADMITTED",
+      "claims": 3,
+      "controls_detected": 3,
+      "controls": 3
+    },
+    {
+      "phase": "authority-k-of-n",
+      "verdict": "ADMITTED",
+      "claims": 5,
+      "controls_detected": 4,
+      "controls": 4
+    },
+    {
+      "phase": "bitcoin-beacon-and-fresh-paths",
+      "verdict": "ADMITTED",
+      "claims": 4,
+      "controls_detected": 5,
+      "controls": 5
+    },
+    {
+      "phase": "temporal-radius",
+      "verdict": "ADMITTED",
+      "claims": 6,
+      "controls_detected": 4,
+      "controls": 4
+    },
+    {
+      "phase": "coupled-radius",
+      "verdict": "ADMITTED",
+      "claims": 4,
+      "controls_detected": 3,
+      "controls": 3
+    },
+    {
+      "phase": "dynamics-trust",
+      "verdict": "ADMITTED",
+      "claims": 4,
+      "controls_detected": 2,
+      "controls": 2
+    },
+    {
+      "phase": "ledger-and-log",
+      "verdict": "ADMITTED",
+      "claims": 2,
+      "controls_detected": 2,
+      "controls": 2
+    },
+    {
+      "phase": "anytime-valid-audit",
+      "verdict": "ADMITTED",
+      "claims": 3,
+      "controls_detected": 1,
+      "controls": 1
+    },
+    {
+      "phase": "cortex-m7-identity-and-cost",
+      "verdict": "ADMITTED",
+      "claims": 6,
+      "controls_detected": 3,
+      "controls": 3
+    },
+    {
+      "phase": "envelope-voting",
+      "verdict": "ADMITTED",
+      "claims": 5,
+      "controls_detected": 3,
+      "controls": 3
+    },
+    {
+      "phase": "dynamics-trust-vector",
+      "verdict": "ADMITTED",
+      "claims": 4,
+      "controls_detected": 3,
+      "controls": 3
+    },
+    {
+      "phase": "frame-budget",
+      "verdict": "ADMITTED",
+      "claims": 6,
+      "controls_detected": 3,
+      "controls": 3
+    },
+    {
+      "phase": "regression-inherited-results",
+      "verdict": "ADMITTED",
+      "claims": 1,
+      "controls_detected": 1,
+      "controls": 1
+    },
+    {
+      "phase": "rt1062-silicon",
+      "verdict": "ADMITTED",
+      "claims": 5,
+      "controls_detected": 4,
+      "controls": 4
+    },
+    {
+      "phase": "baseline-after",
+      "verdict": "ADMITTED",
+      "claims": 41,
+      "controls_detected": 1,
+      "controls": 1
+    }
+  ],
+  "verdict": "ALL PASS",
+  "confidentiality": "CONFIDENTIAL, PRE-PATENT \u2014 USPTO Provisional Application No. 64/183,470 \u2014 DO NOT PUBLISH"
+}

@@ -1,0 +1,20 @@
+CNS UCAE — KERNEL TRIAL REPORT
+UCAE KERNEL TRIAL M5.9.2 (crate cns-ucae 0.5.92: code proved in Lean (Charon + Aeneas; rewrites R1, R3-A, R5-S, R6-bis-I), same results as the sealed predecessor; Cortex-M7 identity 15/15 in QEMU and 6/6 on the i.MX RT1062 silicon at 600 MHz)
+run: UCAE_TRIAL_20261117T215801Z  (online)
+CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470 — DO NOT PUBLISH
+
+  Phase 0  Network Status Verification                                        PASS
+  Phase 1  Source & Environment Integrity                                     PASS
+  Phase 2  Build & Test Suite (offline, vendored)                             PASS
+  Phase 3  Sealed Evidence Run (30 falsifiable phases)                        PASS
+  Phase 4  Independent Cross-Language Reference                               PASS
+  Phase 5  Requirements Traceability & Machine-Checked Theorems               PASS
+  Phase 6  C ABI Conformance                                                  PASS
+  Phase 7  Honesty Checks, Kernel Integrity, Module Isolation & Release Identity PASS
+  Phase 8  Determinism — Replay, Online/Offline & Cross-Platform              PASS
+  Phase 9  Acceptance (UCAE M5.9.2 suites; Cortex-M7 in QEMU and on the i.MX RT1062 silicon) PASS
+  Phase 10  Real Flight Data (ALFA, CC0; local, aggregates only)               PASS
+  Phase 11  Silicon Attack Campaign (i.MX RT1062; Bitcoin-seeded)              PASS
+
+RESULTS SEAL: fd0d1d5deff3920317245ea08b871066bd56b76dfc486527bb34369ac0bf37ee
+VERDICT: ALL PASS

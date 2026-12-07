@@ -1,0 +1,80 @@
+{
+  "ucae_kernel": "UCAE M5.9.2 (crate cns-ucae 0.5.92) — CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470",
+  "phase": 11,
+  "name": "Silicon Attack Campaign (i.MX RT1062; Bitcoin-seeded)",
+  "verdict": "PASS",
+  "cases": [
+    {
+      "id": "P11.1",
+      "description": "Attack seed from the committed Bitcoin block: header proof of work and hash verified, height equal to the height committed (with the hashes of the sealed kernel, tools, expected counts and pre-registered campaign) before the block was mined, block mined after the commitment, two independent explorers agree, and the sealed kernel, tools, expected counts and pre-registered campaign still have the committed hashes",
+      "expected": "8/8 checks OK",
+      "actual": "8/8 OK; block_height 976327 committed_at 2026-11-17T21:12:50Z block_time 2026-11-17T21:54:41Z; seed 4d1f853149300da9\u2026",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P11.2",
+      "description": "Run on the i.MX RT1062 silicon (sealed image, campaign data written at run time): completed with no panic or hard fault, clock measured at 600 MHz \u00b1 1 %, and every section digest and the campaign digest equal to the x86-64 reference computed in this run",
+      "expected": "silicon; identical",
+      "actual": "runner rt1062; clock 599999970 Hz; campaign digest df1e6ae93af8105f\u2026 vs x86-64 df1e6ae93af8105f\u2026; sections equal 14/14; counters equal 60/60",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P11.3",
+      "description": "A \u2014 attacks on evidence, authority and behavior (6 platform classes; P1\u2013P5 synthetic, P6 real): 0 cost violations and 0 wrong claims admitted within the fault budget (A1, A2), radius equal to the brute-force oracle (A1, A2), temporal soundness (A3), never admitted with too few voters (A4), grouping never raises the radius (A5), 0 authority, signature or replay attacks admitted with the honest control accepted and the authority radius equal to brute force (A6, A7), tailoring radius equal to its definition (A8)",
+      "expected": "0 on every criterion",
+      "actual": "0 on every criterion over 15000 evidence instances, 600 windows, 150 formation decisions, 192 authenticated attacks; reported: wrong claims admitted only beyond the budget 291 of 2484 (A2); A3 proven lies in 100.0% of attacked windows; A5 declared independence over-states 72/150; A8 evasion 2291/20000 vs predicted 11.54%",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P11.4",
+      "description": "B \u2014 computational denial: the admission bound is never above the exact radius where the exact search completes (B1), and no every-frame pass under hostile evidence exceeds the usable cycles of the signed budget (B2)",
+      "expected": "0 unsound; worst frame <= 2,400,000",
+      "actual": "B1 unsound 0 of 200 exact; worst admission bound 304269 cycles; worst frame 248452 cycles of 2,400,000; reported B3 background exact worst 2771257 cycles vs signed bound 4,600,000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P11.5",
+      "description": "C \u2014 malformed inputs on the silicon: 100,000 hostile frames and policies and 100,000 hostile bus words processed with no panic or hard fault, every outcome identical to x86-64",
+      "expected": "200,000 processed; identical",
+      "actual": "C1 100000 (83696 refused as malformed, 16304 assessed); C2 100000 (55527 dropped, 44473 decoded); worst C1 case 67472 cycles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P11.6",
+      "description": "D \u2014 single-bit faults: every flip of authenticated evidence, of a computed certificate or of the policy in RAM is detected by re-deriving the frame digest, the assessment or the policy digest",
+      "expected": "0 undetected",
+      "actual": "undetected: evidence 0/1000, certificate 0/1000, policy 0/1000; reported baseline without the checks: decision changed by an evidence flip 660, wrong claim admitted 0; by a certificate flip 87",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P11.7",
+      "description": "E \u2014 endurance on the silicon: the signed every-frame path under hostile evidence repeated for the registered duration; every pass reproduces the first one and no frame exceeds the usable cycles",
+      "expected": ">= 900 s; 0 deviations",
+      "actual": "900 s, 4846 passes, 2,326,080 frames, deviations 0, worst frame 249550 cycles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P11.8",
+      "description": "P6 \u2014 real ALFA windows on the silicon: every packed window certified, identical to x86-64; reported: windows with proven lies per class",
+      "expected": "128 windows",
+      "actual": "128 windows; pre windows=32 kappa_pers_positive=0; post windows=32 kappa_pers_positive=0; ramp2 windows=32 kappa_pers_positive=0; ramp4 windows=32 kappa_pers_positive=0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P11.9",
+      "description": "The campaign re-run on the silicon with NO network, from the same committed block, reproduces RUN 1's campaign digest",
+      "expected": "identical",
+      "actual": "df1e6ae93af8105f\u2026 vs df1e6ae93af8105f\u2026",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

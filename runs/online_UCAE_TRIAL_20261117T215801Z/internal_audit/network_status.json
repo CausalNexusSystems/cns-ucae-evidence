@@ -1,0 +1,18 @@
+{
+  "ucae_kernel": "UCAE M5.9.2 (crate cns-ucae 0.5.92) — CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470",
+  "isolated": false,
+  "message": "NETWORK_REACHABLE \u2014 TCP connection accepted by 8.8.8.8:53, 1.1.1.1:53",
+  "reachable": [
+    "8.8.8.8:53",
+    "1.1.1.1:53"
+  ],
+  "stage": "online_run",
+  "targets_checked": [
+    "8.8.8.8:53",
+    "1.1.1.1:53",
+    "93.184.216.34:80"
+  ],
+  "timeout_ms": 800,
+  "timestamp": "2026-11-17T21:58:02Z",
+  "verdict": "NETWORK_REACHABLE"
+}

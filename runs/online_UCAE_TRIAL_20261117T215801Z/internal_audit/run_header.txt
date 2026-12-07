@@ -1,0 +1,4 @@
+UCAE M5.9.2 · Causal Nexus Systems LLC · Orlando, FL · CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470 — DO NOT PUBLISH
+CNS UCAE kernel trial · UCAE KERNEL TRIAL M5.9.2 (crate cns-ucae 0.5.92: code proved in Lean (Charon + Aeneas; rewrites R1, R3-A, R5-S, R6-bis-I), same results as the sealed predecessor; Cortex-M7 identity 15/15 in QEMU and 6/6 on the i.MX RT1062 silicon at 600 MHz)
+run: UCAE_TRIAL_20261117T215801Z
+network: online

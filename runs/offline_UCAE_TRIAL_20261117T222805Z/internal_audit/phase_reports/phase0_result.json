@@ -1,0 +1,24 @@
+{
+  "ucae_kernel": "UCAE M5.9.2 (crate cns-ucae 0.5.92) — CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470",
+  "phase": 0,
+  "name": "Network Status Verification",
+  "verdict": "PASS",
+  "cases": [
+    {
+      "id": "P0.1",
+      "description": "Network isolated before the offline run starts (method: macOS networksetup (Wi-Fi and every enabled network service off))",
+      "expected": "ISOLATED",
+      "actual": "ISOLATED",
+      "pass": true,
+      "detail": "ISOLATED \u2014 no TCP connection to any public endpoint within 800ms"
+    },
+    {
+      "id": "P0.2",
+      "description": "Online run (RUN 1) present and sealed",
+      "expected": "seal/run_seal.txt present",
+      "actual": "UCAE_TRIAL_20261117T215801Z",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

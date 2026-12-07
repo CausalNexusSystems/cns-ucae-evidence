@@ -1,0 +1,47 @@
+{
+  "phase": 7,
+  "name": "Honesty Checks, Kernel Integrity, Module Isolation & Release Identity",
+  "verdict": "PASS",
+  "cases": [
+    {
+      "id": "P7.1",
+      "description": "No evidence phase is admitted without a negative control (OPEN, never ADMITTED, when a control is missing)",
+      "expected": "0 unfalsifiable phases",
+      "actual": "0 unfalsifiable",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P7.2",
+      "description": "No phase reported OPEN or REFUTED",
+      "expected": "none",
+      "actual": "none",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P7.3",
+      "description": "Kernel source unchanged by the run: the tree hashed again after the run equals the sealed source identity",
+      "expected": "222/222 files match",
+      "actual": "222/222 match; 222 hashed",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P7.4",
+      "description": "Module isolation: no other CNS module is named in any file of this run (self-contained UCAE evidence)",
+      "expected": "0 files",
+      "actual": "0 files",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P7.5",
+      "description": "Release identity: no file of this run names an earlier kernel version (every file is stamped with UCAE M5.9.2 when the run is sealed)",
+      "expected": "0 files",
+      "actual": "0 files",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

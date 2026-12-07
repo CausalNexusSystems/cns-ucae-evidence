@@ -1,0 +1,32 @@
+{
+  "ucae_kernel": "UCAE M5.9.2 (crate cns-ucae 0.5.92) — CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470",
+  "phase": 1,
+  "name": "Source & Environment Integrity",
+  "verdict": "PASS",
+  "cases": [
+    {
+      "id": "P1.1",
+      "description": "Kernel source tree equals the sealed source identity (SOURCE_SEAL_UCAE_M5_9_2)",
+      "expected": "222/222 files match, no extra files",
+      "actual": "222/222 match; changed 0, missing 0, extra 0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P1.2",
+      "description": "Trial tools equal their sealed identity (SOURCE_SEAL_UCAE_TRIAL_TOOLS)",
+      "expected": "6/6 match",
+      "actual": "match",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P1.3",
+      "description": "Execution environment recorded (rustc, cargo, python, cc, platform)",
+      "expected": "recorded",
+      "actual": "recorded",
+      "pass": true,
+      "detail": "rustc rustc 1.94.1 (e408947bf 2026-03-25) | cargo cargo 1.94.1 (29ea6fb6a 2026-03-24) | python Python 3.13.7 | python_trace Python 3.13.7 | python_reference 3.13.7 cryptography 48.0.1 | cc Apple clang version 17.0.0 (clang-1700.6.4.2) | platform Darwin 24.6.0 x86_64"
+    }
+  ]
+}

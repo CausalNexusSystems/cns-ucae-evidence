@@ -1,0 +1,40 @@
+{
+  "ucae_kernel": "UCAE M5.9.2 (crate cns-ucae 0.5.92) — CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470",
+  "phase": 3,
+  "name": "Sealed Evidence Run (30 falsifiable phases)",
+  "verdict": "PASS",
+  "cases": [
+    {
+      "id": "P3.1",
+      "description": "Sealed evidence run verdict",
+      "expected": "ADMITTED",
+      "actual": "ADMITTED",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P3.2",
+      "description": "Every evidence phase ADMITTED (claims hold and every negative control detected)",
+      "expected": "30/30",
+      "actual": "30/30",
+      "pass": true,
+      "detail": "baseline-before, kat-cross-language, differential-20000, theorem1-exact-radius, certificate-soundness, admission-scenarios, measured-platform-real-tpm, fast-path-tesla, bus-adapters, traceability, joint-radius, robust-conformal, online-coverage, group-faults, exact-joint-radius, fresh-probes, authority-k-of-n, bitcoin-beacon-and-fresh-paths, temporal-radius, coupled-radius, dynamics-trust, ledger-and-log, anytime-valid-audit, cortex-m7-identity-and-cost, envelope-voting, dynamics-trust-vector, frame-budget, regression-inherited-results, rt1062-silicon, baseline-after"
+    },
+    {
+      "id": "P3.3",
+      "description": "Falsifiability: planted corruptions detected by the apparatus",
+      "expected": "all detected",
+      "actual": "71/71",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P3.4",
+      "description": "Independent Python verifier (no Rust code): leaves, chain, Merkle root, seals, and self-test catches every edit",
+      "expected": "VALID",
+      "actual": "evidence/ucae_seal.json: VALID  verdict=ADMITTED  phases=30  self-test=caught every edit  time=2026-11-17T22:32:52Z  int",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

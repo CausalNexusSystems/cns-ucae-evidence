@@ -1,0 +1,16 @@
+{
+  "ucae_kernel": "UCAE M5.9.2 (crate cns-ucae 0.5.92) — CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470",
+  "phase": 6,
+  "name": "C ABI Conformance",
+  "verdict": "PASS",
+  "cases": [
+    {
+      "id": "P6.1",
+      "description": "C ABI built and conformance test compiled with strict C99 (-Wall -Wextra -Werror -pedantic) and run against the sealed vectors",
+      "expected": "ALL C CHECKS PASSED (0 failures)",
+      "actual": "ALL C CHECKS PASSED (0 failures)",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

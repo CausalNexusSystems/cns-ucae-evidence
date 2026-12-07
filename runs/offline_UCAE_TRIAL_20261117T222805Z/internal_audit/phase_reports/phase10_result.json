@@ -1,0 +1,64 @@
+{
+  "ucae_kernel": "UCAE M5.9.2 (crate cns-ucae 0.5.92) — CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470",
+  "phase": 10,
+  "name": "Real Flight Data (ALFA, CC0; local, aggregates only)",
+  "verdict": "PASS",
+  "cases": [
+    {
+      "id": "P10.1",
+      "description": "Real data identity: SHA-256 of the ALFA processed.zip read from this project's 03_DATA folder equals the hash declared when it was acquired (public CMU AirLab data, CC0; read-only, never copied into a run)",
+      "expected": "identical",
+      "actual": "identical",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P10.2",
+      "description": "Certificates on real flights: instances built from every flight (standard-library extractor, every parameter declared before the run) and each one certified by the kernel (none refused)",
+      "expected": "47 flights; 0 refused",
+      "actual": "47 flights, 5473 instances; 5473 certified, 0 refused (rc=0)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P10.3",
+      "description": "On every decoupled real instance the scalar temporal certificate and the coupled certificate (one-cell velocity axis) give the same peak, total and \u03ba_peak",
+      "expected": "all agree",
+      "actual": "36/36, 36/36, 36/36, 385/385, 385/385, 385/385, 421/421, 421/421",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P10.4",
+      "description": "Honest pre-failure flight, coupled model at H = 16: the dynamics-trust certificate finds the evidence consistent with the declared dynamics in \u2265 95 % of the decisions",
+      "expected": ">= 95% consistent",
+      "actual": "99.5% consistent of 385 decisions; inconsistent: pre-failure 0.5%, post-failure 2.8%; injected coordinated ramps flagged inconsistent: 2 m/s 0.9%, 4 m/s 1.7%",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P10.5",
+      "description": "Measured independence on real flights (independence study around the kernel's joint radius): every claim holds and every negative control is detected; hypotheses reported whether supported or refuted",
+      "expected": "ADMITTED",
+      "actual": "ADMITTED (rc=0); E1.2 holds; E2.1 holds; E3.1 holds; E3.2 holds; E4.1 holds; E4.2 holds; controls 6/6 detected",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P10.6",
+      "description": "Declared vs measured family structure (reported measurement, hypothesis H3 registered before the first execution): share of held-out decisions whose adversary cost is over-stated when the four altitude sources are declared independent",
+      "expected": "reported",
+      "actual": "2514/3345 decisions over-stated (75.2%); H3 SUPPORTED; measured structure BARO | EKF+HUD | GPS; strongest pair EKF-HUD excess agreement 0.7798; flights used 47 of 47",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P10.7",
+      "description": "Real-data results re-derived with NO network equal the online run's: certificate results digest (SHA-256 chain of every certificate) and independence study seal",
+      "expected": "identical",
+      "actual": "certificates d6aa912e33719904\u2026 vs d6aa912e33719904\u2026; study 27a1aee324b517bd\u2026 vs 27a1aee324b517bd\u2026",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

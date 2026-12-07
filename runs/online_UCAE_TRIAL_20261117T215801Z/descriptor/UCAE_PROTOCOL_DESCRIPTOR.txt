@@ -1,0 +1,57 @@
+UCAE M5.9.2 · Causal Nexus Systems LLC · Orlando, FL · CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470 — DO NOT PUBLISH
+CNS UCAE — KERNEL TRIAL PROTOCOL (UCAE KERNEL TRIAL M5.9.2 (crate cns-ucae 0.5.92: code proved in Lean (Charon + Aeneas; rewrites R1, R3-A, R5-S, R6-bis-I), same results as the sealed predecessor; Cortex-M7 identity 15/15 in QEMU and 6/6 on the i.MX RT1062 silicon at 600 MHz))
+
+Purpose: show, with sealed and independently verifiable evidence, that the UCAE kernel builds
+without network access, passes its full test suite, reproduces its sealed evidence run bit for bit
+with and without network and across platforms, and agrees with an independent Python reference. The evidence is
+self-contained: no other CNS module, disk or reference is used or named.
+
+Official pair: RUN 1 ONLINE (network state recorded) and RUN 2 OFFLINE (network removed before the
+run starts and restored at the end). Both runs execute the whole chain and produce the same folders.
+
+  Phase 0  Network status verification (RUN 2 must be ISOLATED; RUN 1 must be present and sealed)
+  Phase 1  Source and environment integrity (sealed kernel and tool identities; environment recorded)
+  Phase 2  Build from vendored crates (--offline --locked) and full test suite (0 failures, 0 warnings)
+  Phase 3  Sealed evidence run: 30 falsifiable phases (incl. Bitcoin beacon, temporal / coupled radius, dynamics trust,
+           Cortex-M7 identity, envelope τ = n_v + c − f, δ per component, frame budget, regression of the inherited
+           results and the i.MX RT1062 silicon run) with negative controls; independent verifier
+  Phase 4  Independent Python reference regenerates the cross-language vectors bit for bit
+  Phase 5  Requirements traceability (HLR, LLR, code, tests), regenerated matrix identical;
+           machine-checked theorems re-checked with Lean 4.15: every theorem's axioms audited, every negative
+           control rejected in its own range, checker self-test (4 sabotages caught)
+  Phase 6  C ABI conformance (strict C99) against the sealed vectors
+  Phase 7  Honesty checks (no unfalsifiable or open phase), kernel source unchanged by the run, module isolation,
+           release identity (every file names UCAE M5.9.2 and no earlier version)
+  Phase 8  Determinism: RUN 1 self replay; RUN 2 re-derives the RESULTS SEAL with no network and must
+           equal RUN 1 and the cross-platform reference bit for bit
+  Phase 9  Acceptance suites of UCAE M5.9.2, release build: online coverage, group faults, exact joint radius
+           on 22,400 generator instances and the admission budget A(1000), fresh probes with ECVRF and
+           the design x adversary matrix, authority on three paths with canonical lists, Bitcoin beacon
+           on real mainnet headers and fresh selection on all paths, temporal radius T-0..T-6,
+           coupled radius C-0..C-5, dynamics trust D-0..D-4, envelope E-0..E-4, δ per component V-0..V-3,
+           budget B-0..B-3, sliced monitor S-0..S-3; Cortex-M7 identity 15/15 (QEMU, sealed) and on the i.MX RT1062
+           silicon 6/6 at a measured 600 MHz, monitor unit bounds and 480 frames within the signed budget (sealed).
+  Phase 10 Real flight data (public ALFA dataset, CMU AirLab, CC0; 47 flights read-only from this project's
+           03_DATA folder; aggregates only): data identity, temporal / coupled / dynamics-trust certificates on every
+           real decision, measured independence of the altitude sources and its effect on the joint radius; RUN 2
+           re-derives the real-data results with no network
+  Phase 11 Silicon attack campaign on the i.MX RT1062 (pre-registered in the kernel's docs/CAMPAIGN.md; attack seed =
+           SHA-256 of a Bitcoin block committed before it was mined): A attacks on evidence, authority and behavior
+           over six platform classes (five synthetic, one real), B computational denial, C 200,000 malformed inputs,
+           D single-bit faults, E 15-minute endurance; every result identical to x86-64; RUN 2 repeats it offline
+
+Determinism planes (declared):
+  data plane  (must match bit for bit, with and without network, across platforms): the 30 sealed
+              evidence records, their leaves, hash chain, Merkle root and RESULTS SEAL
+  time plane  (differs by design): timestamps, runtimes, phase-report timestamps, run Merkle root
+
+Scope: research software; kernel evidence uses synthetic and recorded test vectors. Nothing from these runs is
+published. CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470.
+Not claimed: DO-178C compliance, a machine-checked proof of the Rust code (the Lean theorems are about
+the model), exactness of J2c* on forests (false), WCET on physical hardware (the QEMU figures are instruction
+counts; the RT1062 figures are worst observed cycles on one board, not a proven WCET), physical TPM, domain validation, that the VRF alone closes grinding, that the
+anytime bound dominates J2c* in general (measured on every instance tested, not proved), that every
+dependence between fault families is detected, that a Bitcoin beacon proof shows the heaviest public chain
+that the dynamics bound is true (dynamics trust quantifies it), that the exact coupled radius fits a
+5 ms tick (it is per session), that the integer branching factor is bounded by 3 (measured, not proved)
+(see the kernel docs/RELEASE_NOTES.md, "What not to claim").

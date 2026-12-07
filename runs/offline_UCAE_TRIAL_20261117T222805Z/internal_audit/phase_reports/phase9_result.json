@@ -1,0 +1,119 @@
+{
+  "phase": 9,
+  "name": "Acceptance (UCAE M5.9.2 suites; Cortex-M7 in QEMU and on the i.MX RT1062 silicon)",
+  "verdict": "PASS",
+  "cases": [
+    {
+      "id": "P9.1",
+      "description": "14 acceptance suites built offline (release) and run: online, groups, joint_exact, probes, authority, beacon, canonical, strict_order, temporal, coupled, dyntrust, envelope, dyntrust_vector, budget",
+      "expected": "14 binaries, 88 passed, 0 failed",
+      "actual": "14 binaries, 88 passed, 0 failed (rc=0)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P9.2",
+      "description": "M-1: exact search equals min(oracle, 8) and the uncapped oracle on every generator instance",
+      "expected": "22400 instances",
+      "actual": "22400 instances",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P9.3",
+      "description": "K-1: on all three counting paths every decision equals the counting oracle (20,000 trials, random revocation, canonical lists)",
+      "expected": "all three paths accept and reject; revocation exercised",
+      "actual": "evaluate 2966, open_session 3947, session_admit 904; 7592 with revocation",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P9.4",
+      "description": "P-4: soundness matrix (designs D0\u2013D2 \u00d7 adversaries A1\u2013A4) equals the research reference",
+      "expected": "12/12 cells",
+      "actual": "12/12 cells",
+      "pass": true,
+      "detail": "D0 A1 SOUND; D0 A2 UNSOUND; D0 A3 UNSOUND; D0 A4 UNSOUND; D1 A1 SOUND; D1 A2 SOUND; D1 A3 UNSOUND; D1 A4 UNSOUND; D2 A1 SOUND; D2 A2 SOUND; D2 A3 SOUND; D2 A4 SOUND"
+    },
+    {
+      "id": "P9.5",
+      "description": "M-3: the admission bound A(1000) is exact on every generator instance and never below J2c* (above it on 7 of 11 hill-climbed instances)",
+      "expected": "22400/22400; 7/11",
+      "actual": "22400/22400; 7/11 (budget 1000)",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P9.6",
+      "description": "M-8: the admission bound reports the caller's cap when A proves the constraint unbreakable, min(A, cap) otherwise (caps 8, 33, 40, 255)",
+      "expected": "every study instance; 3 unbreakable instances",
+      "actual": "5900 instances; 3 unbreakable",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P9.7",
+      "description": "Cortex-M7 (recorded QEMU runs, sealed inputs): 15/15 phase digests equal this run's x86 digests; admission bound + fast-path frame + temporal \u03b2 + coupled projection fit the 5 ms tick; per-session costs and G-7 at 32 families measured",
+      "expected": "sealed phase cortex-m7-identity-and-cost ADMITTED",
+      "actual": "ADMITTED",
+      "pass": true,
+      "detail": "arm-identity: 15/15; admission-in-tick: 55752 + 3404 = 59156 ticks; beacon-cost: 23361 ticks; temporal-per-frame-in-tick: 55752 + 3404 + 9563 + 3283 = 72002 ticks; per-session-costs-recorded: temporal cap 4 70763, cap 8 153768; coupled exact 7811141; dynamics trust 17334612 ticks; g7-full-scale-measured: 445472 ticks"
+    },
+    {
+      "id": "P9.8",
+      "description": "Temporal radius: T-0 (H = 1 = kernel radius), T-1 (2,600 KAT lines bit for bit), T-2 (oracle), T-3 (filter), T-4 (Vertex Cover), T-5 (node bound), T-6 (decoupled bounds) reported by the passing suite",
+      "expected": "7/7 reported",
+      "actual": "7/7 reported",
+      "pass": true,
+      "detail": "T-0 H = 1: the four radii equal correctness_radius on 19919/19919 windows (m \u2264 32); T-1 tests/data/temporal/kat.txt: 2000/2000 lines, 7 values each, bit for bit; T-2 kernel = brute-force oracle (4 radii, 3 \u03ba): 30000/30000 (T \u2264 5, m \u2264 5); T-3 f-robust filter: admits \u21d4 \u03c1_peak > f and empty \u21d4 \u03ba_peak > f: 36116/36116; T-4 Vertex Cover gadget: \u03c1_pers = minimum cover, \u03c1_peak = 1, \u03c1_tot = |E|: 1684/1684; T-5 persistent search nodes \u2264 2\u00b7\u03a3_(q\u2264r)(2^(q+1)\u22121): 3000/3000 (max nodes/bound 1.000); T-6 \u03a3\u03b2 \u2264 \u03c1_tot, max \u03b2 \u2264 \u03c1_peak \u2264 \u03c1_pers, \u03b2_0 = \u03c1_single: 20000/20000; \u03b2_j = kernel radius "
+    },
+    {
+      "id": "P9.9",
+      "description": "Coupled radius: C-0 (d = 1 = temporal), C-1 (Z\u00b2 oracle), C-2 (1,500 KAT lines), C-3 (projection), C-4 (search = enumeration), C-5 (real LP never above) reported by the passing suite",
+      "expected": "6/6 reported",
+      "actual": "6/6 reported",
+      "pass": true,
+      "detail": "C-0 d = 1 (A = I, position only): coupled certificate = temporal certificate on 4000/4000;; C-1 kernel = Z\u00b2 brute-force oracle (4 radii, 3 \u03ba): 12000/12000; strict gaps single<peak, p; C-2 KAT 1500/1500 lines, 7 values each, bit for bit; C-3 projection \u2264 \u03c1_peak: 6000/6000; exact with A = I and only the claim direction measured; C-4 bounded search = subset enumeration (\u03c1_pers and \u03ba_pers): 3000/3000; largest minimal co; C-5 lifted real LP vs integer kernel (\u03c1_pers): equal 1488, strictly below 12, never above;"
+    },
+    {
+      "id": "P9.10",
+      "description": "Dynamics trust: D-0..D-3 (1,200 KAT lines, binary search = scan), random wider range, D-4 (coordinated ramp beyond \u03b4_phys, 1-D model silent) reported by the passing suite",
+      "expected": "3/3 reported",
+      "actual": "3/3 reported",
+      "pass": true,
+      "detail": "D-0..D-3 KAT 1200/1200 (\u03c1_peak(\u03b4) and \u03ba>0 at \u03b4 = 0..6, bit for bit); \u03b4 = 0 = coupled base;; D-1..D-3 random (T \u2264 4, \u03b4_max = 9): binary search = scan on 2000/2000; D-4 coordinated ramp: \u03c1_model grows with the ramp and crosses \u03b4_phys = 5; the 1-D model do"
+    },
+    {
+      "id": "P9.11",
+      "description": "Envelope \u03c4 = n_v + c \u2212 f: E-0 (equal when all report), E-1 (Proposition E), E-2 (counterexample through the kernel), E-3 (too few voters), E-4 (digest) reported by the passing suite",
+      "expected": "5/5 reported",
+      "actual": "5/5 reported",
+      "pass": true,
+      "detail": "E-0 every family reports: thresholds equal for all n \u2264 32, f, c; kernel assessments equal ; E-1 Proposition E: truth in the Voting envelope on 193892/193892 instances with an envelop; E-2 counterexample: AllDeclared refuses an exact honest prediction (Overconfident, OD 3000; E-3 n_v + c \u2212 f < 1: OPEN with TooFewVoters (Voting) / SensorDisagreement (AllDeclared); n; E-4 legacy digest = sealed vector ca14abac1f4730d2\u2026; Voting digest differs"
+    },
+    {
+      "id": "P9.12",
+      "description": "\u03b4 per component: V-0 (uniform scale = uniform widening), V-1/V-2 (= independent reference, monotone, certificate), V-3 (validation) reported by the passing suite",
+      "expected": "3/3 reported",
+      "actual": "3/3 reported",
+      "pass": true,
+      "detail": "V-0 uniform scale (1, 1) = uniform widening on 1500/1500 instances (radii \u03b4 = 0..6, total ; V-1 kernel = reference with per-component widening on 1200/1200 instances, monotone in \u03b4; ; V-3 scales validated: negative, all-zero, oversized and over-the-point-bound scales refuse"
+    },
+    {
+      "id": "P9.13",
+      "description": "Short space: B-0..B-3 (plan, Theorem B, refusals, digest) and S-0..S-3 (in place, sliced = observe, stress partition = oracle, misuse) reported by the passing suite",
+      "expected": "8/8 reported",
+      "actual": "8/8 reported",
+      "pass": true,
+      "detail": "B-0 silicon costs, frame 3,000,000 cycles, margin 20 %: usable 2400000 every-frame 409904 ; B-1 Theorem B on 23244 feasible random policies (planned \u2264 usable, reserves within shares,; B-2 infeasible budgets refused (Unavailable), malformed policies refused (Malformed); B-3 budget policy digest binds every field (12 single-field edits change it); S-0 reset = new for n = 7, 12, 32; EMPTY and a failed reset are inert; size 67792 bytes; S-1 sliced = observe for slices 1, 2, 7, 33, 100, 528, all at n = 7, 12, 32 (3598 events, ; S-2 stress partition = independent oracle (measured partition joined with the pairs at the; S-3 misuse refused: advance without latch, wrong length, overlapping observations"
+    },
+    {
+      "id": "P9.14",
+      "description": "i.MX RT1062 silicon (recorded, sealed input): identity 6/6 with this run, clock measured at 600 MHz, monitor unit bounds, 480 frames within the signed budget (sealed phase rt1062-silicon); budget plan and sliced monitor (frame-budget); the 22 inherited evidence phases compute their archived values (regression-inherited-results)",
+      "expected": "rt1062-silicon, frame-budget, regression-inherited-results ADMITTED",
+      "actual": "rt1062-silicon ADMITTED; frame-budget ADMITTED; regression-inherited-results ADMITTED",
+      "pass": true,
+      "detail": "silicon-identity: 6/6; clock-600mhz: cpuid r1p1 true; boot 396000034 Hz; run 599999970 Hz; monitor-unit-bounds: test 26993 \u2264 42500; latch 32983 \u2264 42500; b5-frame-loop: worst 835712, cold 834842 \u2264 usable 2400000 (recorded plan 2400000); frames 480; observations 20; stack-measured: 181432 bytes"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "ucae_kernel": "UCAE M5.9.2 (crate cns-ucae 0.5.92) — CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470",
+  "isolated": true,
+  "message": "ISOLATED \u2014 no TCP connection to any public endpoint within 800ms",
+  "reachable": [],
+  "stage": "offline_run",
+  "targets_checked": [
+    "8.8.8.8:53",
+    "1.1.1.1:53",
+    "93.184.216.34:80"
+  ],
+  "timeout_ms": 800,
+  "timestamp": "2026-11-17T22:28:10Z",
+  "verdict": "ISOLATED"
+}

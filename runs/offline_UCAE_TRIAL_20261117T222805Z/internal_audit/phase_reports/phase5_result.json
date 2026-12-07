@@ -1,0 +1,32 @@
+{
+  "ucae_kernel": "UCAE M5.9.2 (crate cns-ucae 0.5.92) — CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470",
+  "phase": 5,
+  "name": "Requirements Traceability & Machine-Checked Theorems",
+  "verdict": "PASS",
+  "cases": [
+    {
+      "id": "P5.1",
+      "description": "Bidirectional traceability: every HLR, LLR, public function and test traced, no orphans",
+      "expected": "TRACE COMPLETE",
+      "actual": "25 HLR, 80 LLR, 178 public functions, 192 tests: TRACE COMPLETE",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P5.2",
+      "description": "Regenerated traceability matrix equals the sealed matrix",
+      "expected": "identical",
+      "actual": "identical",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P5.3",
+      "description": "Machine-checked theorems (Lean 4.15, hardened check): every proof file checks with no sorry (axioms printed and audited for every theorem), every false theorem of every negative-control file rejected inside its own line range, and the checker's self-test catches all four sabotages",
+      "expected": "PROOFS OK; 12 negative-control files fully rejected; SELFTEST OK (4 sabotages caught)",
+      "actual": "PROOFS OK; 12/12 negative-control files; SELFTEST OK (4 caught); rc=0",
+      "pass": true,
+      "detail": "negative_control.lean: 2/2; negative_control_j2c.lean: 2/2; negative_control_online.lean: 2/2; negative_control_groups.lean: 2/2; negative_control_o1.lean: 2/2; negative_control_probes.lean: 2/2; negative_control_keys.lean: 3/3; negative_control_temporal.lean: 4/4; negative_control_coupled.lean: 4/4; negative_control_dyntrust.lean: 5/5; negative_control_envelope.lean: 3/3; negative_control_budget.lean: 3/3"
+    }
+  ]
+}

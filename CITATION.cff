@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you refer to these results, please cite the preprint."
+title: "CNS UCAE — Public evidence of the kernel trial of 17 November 2026"
+authors:
+  - family-names: Moreno
+    given-names: Anthony
+    affiliation: "Causal Nexus Systems LLC"
+date-released: 2026-12-07
+preferred-citation:
+  type: article
+  title: "Exact Temporal Adversarial Radii for Secure State Estimation with Interval Evidence: Peak, Persistent and Total Corruption Budgets, Coupled Dynamics, and Certified Dynamics Trust"
+  authors:
+    - family-names: Moreno
+      given-names: Anthony
+  year: 2026
+  version: v2
+  doi: 10.5281/zenodo.24950773
+  publisher:
+    name: Zenodo

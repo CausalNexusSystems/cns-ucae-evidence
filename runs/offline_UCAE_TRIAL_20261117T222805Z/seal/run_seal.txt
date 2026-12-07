@@ -1,0 +1,15 @@
+CNS RUN SEAL
+run_id: UCAE_TRIAL_20261117T222805Z
+trial: UCAE KERNEL TRIAL M5.9.2 (crate cns-ucae 0.5.92: code proved in Lean (Charon + Aeneas; rewrites R1, R3-A, R5-S, R6-bis-I), same results as the sealed predecessor; Cortex-M7 identity 15/15 in QEMU and 6/6 on the i.MX RT1062 silicon at 600 MHz)
+merkle_root: 172ff56514e6d74049bafe384004bb84abe96aacf01e2b93d2b9c14a577c4822
+manifest_sha256: f697c098c1edb5f9137b47d0a093062bc6dff8d66d94e0b381cdef8dfda3c138
+results_seal: fd0d1d5deff3920317245ea08b871066bd56b76dfc486527bb34369ac0bf37ee
+evidence_merkle_root: 50591198352debe4b887d375a1dad23d9a2d699c764cd35d4a425f031d272b63
+network_mode: offline (compared with UCAE_TRIAL_20261117T215801Z)
+online_run_results_seal_replayed_offline: fd0d1d5deff3920317245ea08b871066bd56b76dfc486527bb34369ac0bf37ee
+reference_results_seal: fd0d1d5deff3920317245ea08b871066bd56b76dfc486527bb34369ac0bf37ee
+package_merkle_root: 0e656a8f1a47929b0e5ff0a18a86e6bafe7efbd2f84b7b3fc4619de422965f88
+sealed_at: 2026-11-17T22:57:18Z
+verdict: ALL PASS
+architecture: DETERMINISTIC_EVALUATION_AUTHORITY_NO_EVIDENCE_NO_CLAIM
+confidentiality: CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470 — DO NOT PUBLISH

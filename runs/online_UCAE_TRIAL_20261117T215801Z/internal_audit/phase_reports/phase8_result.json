@@ -1,0 +1,24 @@
+{
+  "ucae_kernel": "UCAE M5.9.2 (crate cns-ucae 0.5.92) — CONFIDENTIAL, PRE-PATENT — USPTO Provisional Application No. 64/183,470",
+  "phase": 8,
+  "name": "Determinism \u2014 Replay, Online/Offline & Cross-Platform",
+  "verdict": "PASS",
+  "cases": [
+    {
+      "id": "P8.1",
+      "description": "Self replay: the sealed evidence run executed a second time reproduces the RESULTS SEAL bit for bit",
+      "expected": "identical",
+      "actual": "fd0d1d5deff39203\u2026 vs fd0d1d5deff39203\u2026",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "id": "P8.2",
+      "description": "RESULTS SEAL equals the cross-platform reference recorded before this trial (REFERENCE_RESULTS_SEAL_UCAE_M5_9_2)",
+      "expected": "identical",
+      "actual": "fd0d1d5deff39203\u2026 vs fd0d1d5deff39203\u2026",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}
